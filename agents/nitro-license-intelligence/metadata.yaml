@@ -1,0 +1,22 @@
+﻿name: nitro-license-intelligence
+type: agent
+version: 1.0.0
+associated_tools: []
+
+publisher:
+  name: Tuple Tech
+  contact: support@tupletechnologies.net
+  support_url: https://www.tupletechnologies.net/products/nitro/
+  party: 3p
+
+description: >
+  Nitro License Intelligence helps engineering and IT teams analyze EDA software license usage,
+  availability, denials, utilization trends, and optimization opportunities in FlexNet license
+  environments using data supplied through Microsoft Discovery.
+
+tags:
+  - license-management
+  - software-licensing
+  - license-analytics
+  - engineering
+  - optimization
